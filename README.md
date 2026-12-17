@@ -32,7 +32,7 @@ For additional examples and API documentation, see [Usage Documentation](docs/us
 
 ## Manual Integration
 
-Download [Vector.h](https://github.com/DanielArndt0/Vector/blob/main/include/Vector.h) from the repository and add it to your project's include directory.
+Download [Vector.h](https://github.com/ccl-libs/vector/blob/main/include/Vector.h) from the repository and add it to your project's include directory.
 
 Include the header using `#include "Vector.h"`. No additional dependencies or separate compilation are required.
 
@@ -47,7 +47,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     Vector
-    GIT_REPOSITORY https://github.com/DanielArndt0/Vector.git
+    GIT_REPOSITORY https://github.com/ccl-libs/vector.git
     GIT_TAG v1.0.0
 )
 
